@@ -19,6 +19,10 @@ const NavBar = ({ user, onLogout }) => {
           </div>
         ) : (
           <div className="auth-links">
+            <Link to ="/notes" className="nav-link">notes </Link>
+              <Link to="/journalmap" className="nav-link">
+              maps
+            </Link>
             <Link to="/login" className="nav-link">
               Login
             </Link>
